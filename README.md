@@ -1,3 +1,6 @@
-* Hello, world!
+## Backlog
 
-I study in Netology 
+
+Это учебный репозиторий Нетологии.На его примере мы демонстрируем работу с Fork и ветками с Git
+
+## New title
